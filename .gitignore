@@ -42,6 +42,10 @@ out/
 ### VS Code ###
 .vscode/
 
+### Claude Code ###
+.claude/
+CLAUDE.local.md
+
 ### CSS ###
 _site/
 *.css
